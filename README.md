@@ -71,8 +71,9 @@ Flipped classrooms, simulation, assessment design and item writing for undergrad
 <tr>
 <td colspan="2" valign="top">
 
-### 🎙️ [Advisiva Clinical Moments](https://github.com/farukdanis/advisiva-clinical-moments) · *in development*
-Most emergency errors are not knowledge failures — they happen between the decision, the handover and the action. Advisiva Clinical Moments is a short, voice-driven training experience that lets clinicians rehearse that chain and see, side by side, what they said, what was confirmed and what actually happened. Developed for the EM-IDEA interactive station at EACEM 2026 (Antalya, November 2026).
+### 🔒 Advisiva · *two projects, one moment — unveiling 20 November 2026*
+*Voice. A patient. No time.* · *Rubble. A crowd. Four colours.*
+Two emergency-medicine projects built for a single moment. The curtain opens at EACEM 2026, Antalya — 20 November, 11:00. → [advisiva.com](https://advisiva.com/)
 
 </td>
 </tr>

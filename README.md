@@ -7,13 +7,14 @@
 **Emergency Physician · Academic · Medical Educator**
 
 <a href="https://github.com/farukdanis">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=1F9BCF&center=true&vCenter=true&width=700&lines=Emergency+Medicine+%E2%80%A2+Bolu+Abant+%C4%B0zzet+Baysal+University;Resuscitation+%E2%80%A2+Airway+%E2%80%A2+Trauma+%E2%80%A2+Critical+Care;Journal+editor+%E2%80%A2+Peer+reviewer+%E2%80%A2+Medical+educator;Turning+clinical+workflows+into+AI-assisted+tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=1F9BCF&center=true&vCenter=true&width=700&lines=Emergency+Medicine+%E2%80%A2+Bolu+Abant+%C4%B0zzet+Baysal+University;Resuscitation+%E2%80%A2+Airway+%E2%80%A2+Trauma+%E2%80%A2+Critical+Care;Journal+editor+%E2%80%A2+Peer+reviewer+%E2%80%A2+Medical+educator;Turning+clinical+workflows+into+open+AI+tools;Synthetic+data+%E2%80%A2+Simulation+%E2%80%A2+Research+software" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <a href="https://orcid.org/0000-0001-8722-5402"><img src="https://img.shields.io/badge/ORCID-0000--0001--8722--5402-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
 <a href="https://scholar.google.com/citations?user=4Z8joA0AAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+<a href="https://huggingface.co/farukdanis"><img src="https://img.shields.io/badge/Hugging_Face-farukdanis-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
 <a href="https://www.scopus.com/authid/detail.uri?authorId=57447149900"><img src="https://img.shields.io/badge/Scopus-57447149900-E9711C?style=for-the-badge&logo=elsevier&logoColor=white" alt="Scopus"/></a>
 <a href="https://www.webofscience.com/wos/author/record/J-7510-2015"><img src="https://img.shields.io/badge/Web_of_Science-J--7510--2015-5E33BF?style=for-the-badge&logo=clarivate&logoColor=white" alt="Web of Science"/></a>
 
@@ -64,6 +65,55 @@ Where large language models genuinely help medical writing, peer review and edit
 
 ### 🎓 Medical Education
 Flipped classrooms, simulation, assessment design and item writing for undergraduate and residency training in emergency medicine.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🎙️ [Advisiva Clinical Moments](https://github.com/farukdanis/advisiva-clinical-moments) · *in development*
+Most emergency errors are not knowledge failures — they happen between the decision, the handover and the action. Advisiva Clinical Moments is a short, voice-driven training experience that lets clinicians rehearse that chain and see, side by side, what they said, what was confirmed and what actually happened. Developed for the EM-IDEA interactive station at EACEM 2026 (Antalya, November 2026).
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Open Projects
+
+Clinical problems first, code second. Everything below is built by a practising emergency physician and released openly for teaching, research and reuse.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 [Turkish ED Synthetic Cohort](https://github.com/farukdanis/turkish-ed-synthetic-cohort)
+A realistic, fully synthetic emergency-department cohort (demographics, triage, vitals, labs, ICD-10 diagnoses, disposition, 30-day outcome) built by parametric generation under documented clinical assumptions — zero real patient data. Open sample for teaching and ML prototyping; full and custom cohorts on request.
+<br/>🤗 [Sample dataset on Hugging Face](https://huggingface.co/datasets/farukdanis/turkish-ed-synthetic-cohort)
+
+</td>
+<td width="50%" valign="top">
+
+### 📐 [Clinical Sample Size](https://github.com/farukdanis/clinical-sample-size)
+A bilingual (TR/EN) calculator for the designs clinicians actually run: proportions, means, diagnostic accuracy, ROC AUC, regression EPV, survival, non-inferiority — each result with formula, assumptions and a ready-to-paste methods sentence.
+<br/>🤗 [Live demo](https://huggingface.co/spaces/farukdanis/clinical-sample-size)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧭 [Conference Compass](https://github.com/farukdanis/conference-compass)
+A privacy-first agenda planner for large scientific congresses: multilingual MiniLM semantic matching of interests to sessions, conflict-free schedules, ICS/PDF export, offline cache and cookie-less aggregate analytics. Originally built for a national emergency medicine congress.
+<br/>🤗 [Live demo](https://huggingface.co/spaces/farukdanis/conference-compass)
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 [Emergency Simulation Scenarios](https://github.com/farukdanis/em-simulation-scenarios)
+Bilingual (TR/EN) high-fidelity simulation scenarios for paediatric and wilderness emergencies in a structured, machine-readable format (state flows, critical actions, debriefing). Open sample scenario; full library available for institutional licensing.
+<br/>🤗 [Sample on Hugging Face](https://huggingface.co/datasets/farukdanis/em-simulation-scenarios)
 
 </td>
 </tr>
@@ -132,12 +182,10 @@ flowchart TD
     class A,B,C,D node;
 ```
 
-<!--
-  GitHub statistics cards — uncomment once public repositories are live:
-
+<div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=farukdanis&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=1F9BCF&icon_color=7FD1E8&text_color=C9D1D9&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farukdanis&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=1F9BCF&text_color=C9D1D9&langs_count=6" alt="Top Languages"/>
--->
+</div>
 
 ---
 
@@ -153,7 +201,7 @@ I am open to collaboration on **emergency medicine research**, **multicentre stu
 
 <i>"The patient in front of you does not care about your p-value — but the next thousand do."</i>
 
-<img src="https://komarev.com/ghpvc/?username=farukdanis&label=Profile%20views&color=1F9BCF&style=flat&base=12400" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=farukdanis&label=Profile%20views&color=1F9BCF&style=flat" alt="Profile views"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7FD1E8,50:1F9BCF,100:0B6E99&height=120&section=footer" alt="footer"/>
 

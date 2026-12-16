@@ -71,9 +71,9 @@ Flipped classrooms, simulation, assessment design and item writing for undergrad
 <tr>
 <td colspan="2" valign="top">
 
-### 🔒 Advisiva · *two projects, one moment — unveiling 20 November 2026*
+### 🎓 Advisiva · *EM-IDEA project, EACEM 2026*
 *Voice. A patient. No time.* · *Rubble. A crowd. Four colours.*
-Two emergency-medicine projects built for a single moment. The curtain opens at EACEM 2026, Antalya — 20 November, 11:00. → [advisiva.com](https://advisiva.com/)
+Two voice-based emergency-medicine projects presented at the EM-IDEA session of EACEM 2026 (Antalya, 20 November 2026). Advisiva is an academic project for research and education: it is not a company or a commercial product, and it is not a clinical decision tool. → [advisiva.com](https://advisiva.com/)
 
 </td>
 </tr>

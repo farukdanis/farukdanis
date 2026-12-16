@@ -38,7 +38,7 @@ My week runs on three tracks that keep feeding each other: **the resuscitation b
 role:      Assistant Professor of Emergency Medicine
 clinical:  Airway · Resuscitation · Trauma · Critical Care · Point-of-Care Ultrasound
 academic:  Editorial roles · Peer review · Thesis supervision · Undergraduate teaching
-society:   Chair, Media & Communications Committee — EMAT
+fellowship: EMAT Academy Fellow (FEMAT, 2026)
 interests: Decision rules · AI in medical publishing · Educational design
 location:  Bolu, Türkiye 🇹🇷
 ```
@@ -132,7 +132,7 @@ Bilingual (TR/EN) high-fidelity simulation scenarios for paediatric and wilderne
 | **Peer review** | 65+ completed reviews across 15 journals |
 | **Editorial roles** | *Anatolian Journal of Emergency Medicine* · *Abant Medical Journal* |
 | **Translation** | ATLS (Advanced Trauma Life Support) — Turkish edition contributor |
-| **Society** | Chair, Media & Communications Committee — Emergency Medicine Association of Türkiye (EMAT) |
+| **Fellowship** | EMAT Academy Fellow (FEMAT, 2026) — Emergency Medicine Association of Türkiye |
 
 </div>
 
